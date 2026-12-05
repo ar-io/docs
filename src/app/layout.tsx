@@ -3,7 +3,6 @@ import "katex/dist/katex.css";
 import { RootProvider } from "@/components/provider";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import Script from "next/script";
 import SearchDialog from "@/components/search";
 import { AskArieProvider } from "@/components/ask-arie/AskArieContext";
 import { AskArieWidget } from "@/components/ask-arie/AskArieWidget";
@@ -61,11 +60,6 @@ export default function Layout({ children }: { children: ReactNode }) {
           inline <script> at the top of <head> in every exported HTML file by
           scripts/inject-chunk-load-recovery.ts (run as a post-build step).
         */}
-        <Script
-          src="https://plausible.io/js/script.js"
-          defer
-          data-domain="docs.ar.io"
-        />
         <RootProvider
           search={{
             SearchDialog,
